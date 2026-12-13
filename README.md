@@ -36,26 +36,21 @@ Select the specific frame while generating code using Anima plugin.
 ## CODE:
 page 1
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Saveetha Chess Competition</title>
+  <meta charset="utf-8" />
   <link rel="stylesheet" href="globals.css" />
-  <link rel="stylesheet" href="styleguide.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="android-compact">
-    <img class="adcbd-fe-a" src="img/adc549bd-fe54-438a-95d0-ab1944643cf5-1.png" alt="Background graphic" />
-    <img class="rectangle" src="img/rectangle-1.svg" alt="Decorative banner" />
-
-    <h1 class="WELCOM-TO-SAVEETHA">WELCOME TO SAVEETHA CHESS COMPETITION</h1>
-
-    <div class="div"></div>
-    <button type="button" class="text-wrapper">REGISTER</button>
-
-    <img class="saveetha-collage" src="img/saveetha-collage-1.png" alt="Saveetha College" />
+    <img class="image" src="img/image-1.png" />
+    <div class="rectangle"></div>
+    <div class="text-wrapper">WELCOME TO SAVEETHA CHESS COMPETITION</div>
+    <img class="img" src="img/image-2.png" />
+    <div class="rectangle-2"></div>
+    <div class="text-wrapper-2">REGISTER</div>
   </div>
 </body>
 </html>
@@ -63,43 +58,47 @@ page 1
 page 2 
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Saveetha Chess Competition</title>
-  <link rel="stylesheet" href="globals.css">
-  <link rel="stylesheet" href="styleguide.css">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="android-compact">
-    <img class="adcbd-fe-a" src="img/adc549bd-fe54-438a-95d0-ab1944643cf5-1.png" alt="Background graphic" />
-    <img class="rectangle" src="img/rectangle-1.svg" alt="Decorative shape" />
-    
-    <h1 class="WELCOM-TO-SAVEETHA">WELCOME TO SAVEETHA CHESS COMPETITION</h1>
-    
-    <div class="div"></div>
-    <button class="text-wrapper" type="button">REGISTER</button>
-    
-    <img class="saveetha-collage" src="img/saveetha-collage-1.png" alt="Saveetha Engineering College" />
+    <div class="rectangle"></div>
+    <div class="text-wrapper">NAME</div>
+    <div class="rectangle-2"></div>
+    <div class="text-wrapper-2">AGE</div>
+    <div class="rectangle-3"></div>
+    <div class="text-wrapper-3">GMAIL-ID</div>
+    <div class="rectangle-4"></div>
+    <div class="text-wrapper-4">MOBILE-NO</div>
+    <div class="rectangle-5"></div>
+    <div class="text-wrapper-5">ENTER</div>
   </div>
+</body>
+</html>
 
   page 3
 
+<!DOCTYPE html>
 <html>
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="styleguide.css">
-<link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<div class="android-compact" ><img class="a-ac-cc" src="img/a1852010-ac39-4c1c-90e0-b3128fe922c5-1.png" />
-<div class="rectangle" ></div>
-<div class="START-IN-JANUARY" >START&nbsp;&nbsp;IN JANUARY&nbsp;&nbsp; 26th&nbsp;&nbsp;2027</div></div>
+  <div class="android-compact">
+    <img class="image" src="img/image-3.png" />
+    <div class="rectangle"></div>
+    <div class="text-wrapper">START IN JANUARY 26th 2027</div>
+  </div>
 </body>
+</html>
 </html>
 ## OUTPUT:
 <img width="1080" height="766" alt="{19ADB223-E0B2-4998-BF29-735B16B92B30}" src="https://github.com/user-attachments/assets/dcd33f79-1409-429a-83c3-8ae25a79f370" />
