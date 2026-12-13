@@ -60,9 +60,54 @@ page 1
   </div>
 </body>
 </html>
-```
 
 page 2
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="android-compact">
+      <div class="rectangle"></div>
+      <div class="div"></div>
+      <div class="rectangle-2"></div>
+      <div class="rectangle-3"></div>
+      <div class="text-wrapper">MOBILE-NO</div>
+      <div class="text-wrapper-2">NAME</div>
+      <div class="text-wrapper-3">AGE</div>
+      <div class="text-wrapper-4">GMAIL-ID</div>
+      <div class="rectangle-4"></div>
+      <div class="text-wrapper-5">ENTER</div>
+    </div>
+  </body>
+</html>
+page 3
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="android-compact">
+      <img class="a-ac-cc" src="img/a1852010-ac39-4c1c-90e0-b3128fe922c5-1.png" />
+      <div class="rectangle"></div>
+      <div class="START-IN-JANUARY">START &nbsp;&nbsp; IN JANUARY &nbsp;&nbsp; 26th &nbsp;&nbsp; 2027</div>
+    </div>
+  </body>
+</html>
+
+```
+
+
 ## OUTPUT:
 <img width="1080" height="766" alt="{19ADB223-E0B2-4998-BF29-735B16B92B30}" src="https://github.com/user-attachments/assets/dcd33f79-1409-429a-83c3-8ae25a79f370" />
 
