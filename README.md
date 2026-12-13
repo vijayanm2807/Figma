@@ -1,5 +1,5 @@
-# Ex08 Event Registration Web Application
-## Date:
+# Ex09 Event Registration Web Application
+## Date:11/12/2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -34,9 +34,76 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+page 1
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saveetha Chess Competition</title>
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="styleguide.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="android-compact">
+    <img class="adcbd-fe-a" src="img/adc549bd-fe54-438a-95d0-ab1944643cf5-1.png" alt="Background graphic" />
+    <img class="rectangle" src="img/rectangle-1.svg" alt="Decorative banner" />
 
+    <h1 class="WELCOM-TO-SAVEETHA">WELCOME TO SAVEETHA CHESS COMPETITION</h1>
 
+    <div class="div"></div>
+    <button type="button" class="text-wrapper">REGISTER</button>
+
+    <img class="saveetha-collage" src="img/saveetha-collage-1.png" alt="Saveetha College" />
+  </div>
+</body>
+</html>
+
+page 2 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saveetha Chess Competition</title>
+  <link rel="stylesheet" href="globals.css">
+  <link rel="stylesheet" href="styleguide.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="android-compact">
+    <img class="adcbd-fe-a" src="img/adc549bd-fe54-438a-95d0-ab1944643cf5-1.png" alt="Background graphic" />
+    <img class="rectangle" src="img/rectangle-1.svg" alt="Decorative shape" />
+    
+    <h1 class="WELCOM-TO-SAVEETHA">WELCOME TO SAVEETHA CHESS COMPETITION</h1>
+    
+    <div class="div"></div>
+    <button class="text-wrapper" type="button">REGISTER</button>
+    
+    <img class="saveetha-collage" src="img/saveetha-collage-1.png" alt="Saveetha Engineering College" />
+  </div>
+
+  page 3
+
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="styleguide.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="android-compact" ><img class="a-ac-cc" src="img/a1852010-ac39-4c1c-90e0-b3128fe922c5-1.png" />
+<div class="rectangle" ></div>
+<div class="START-IN-JANUARY" >START&nbsp;&nbsp;IN JANUARY&nbsp;&nbsp; 26th&nbsp;&nbsp;2027</div></div>
+</body>
+</html>
 ## OUTPUT:
+<img width="1080" height="766" alt="{19ADB223-E0B2-4998-BF29-735B16B92B30}" src="https://github.com/user-attachments/assets/dcd33f79-1409-429a-83c3-8ae25a79f370" />
+
 
 
 ## RESULT:
