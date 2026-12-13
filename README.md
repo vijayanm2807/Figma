@@ -34,6 +34,7 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```
 page 1
 <!DOCTYPE html>
 <html lang="en">
@@ -59,6 +60,7 @@ page 1
   </div>
 </body>
 </html>
+```
 
 page 2
 ## OUTPUT:
